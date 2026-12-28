@@ -55,8 +55,8 @@ Toda la información que ingresas o adjuntas permanece exclusivamente en tu comp
   - Cuando eliges explícitamente **Guardar Paquete Completo / Exportar PDF**, exportar un archivo `.docx`/`.pdf` de **TextoDocx**, o crear un **Respaldo Completo Portátil (`.zip`)**, dichos archivos se guardan **sin cifrar** para que puedas imprimirlos, abrirlos o moverlos a otra PC.
   - Debido a que los PDFs del Form 1040 y los respaldos `.zip` exportados contienen información personal sensible (incluidos SSN y datos bancarios), es tu exclusiva responsabilidad resguardarlos, cifrarlos (por ejemplo, con BitLocker) o eliminarlos de forma segura cuando ya no los necesites.
 
-### 3. Asistente Local Offline (Solo en Memoria RAM)
-El asistente integrado opera 100 % sin conexión mediante un motor local determinístico de búsqueda y reglas (`SQLite FTS5` + base de conocimiento fija del IRS), sin acceso a internet ni servidores LLM externos. Nunca muestra ni guarda tu SSN o cuentas bancarias en la conversación, y el historial existe solo en memoria RAM hasta que lo limpias o cierras la app.
+### 3. Guía Local 1040 Offline (Solo en Memoria RAM)
+La Guía Local 1040 integrada opera 100 % sin conexión mediante un motor local determinístico de búsqueda y reglas (`SQLite FTS5` + base de conocimiento fija del IRS), sin acceso a internet ni servidores LLM externos. Nunca muestra ni guarda tu SSN o cuentas bancarias en la conversación, y el historial existe solo en memoria RAM hasta que lo limpias o cierras la app.
 
 ### 4. Enlaces Externos Iniciados por el Usuario y Funciones de Windows
 - **Enlaces Externos:** Los botones hacia páginas oficiales del IRS (`https://www.irs.gov/...`) o actualizaciones de Microsoft Store (`https://apps.microsoft.com/...`) se abren en tu navegador predeterminado **únicamente cuando haces clic en ellos** y se rigen por las políticas de privacidad de dichos sitios.
