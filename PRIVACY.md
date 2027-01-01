@@ -1,6 +1,6 @@
 # Privacy Policy — Personal 1040 (Política de Privacidad)
 
-**Effective Date / Fecha de vigencia:** December 31, 2026  
+**Effective Date / Fecha de vigencia:** January 1, 2027  
 **Publisher / Publicador:** Bastidas Personal 1040  
 **Application / Aplicación:** Personal 1040 (Windows 10/11 Desktop — Independent Software; Not Affiliated with the IRS)
 
@@ -28,7 +28,7 @@ The built-in Local 1040 Guide operates 100% offline using a local deterministic 
 
 ### 4. User-Initiated External Links & Windows OS Features
 - **External Links:** Buttons for official IRS pages (`https://www.irs.gov/...`) or Microsoft Store updates (`https://apps.microsoft.com/...`) open in your default browser **only when you explicitly click them** and are governed by the respective website's privacy policy.
-- **Optional Windows Voice Typing (`Win + H` in TextoDocx):** Clicking **Dictate** invokes the native Windows OS Voice Typing feature (`Win + H`). Personal 1040 itself never transmits audio; if you have enabled Microsoft's "Online speech recognition" in Windows Settings, speech processing is governed by Microsoft's Windows privacy settings. Do not dictate SSNs or bank numbers.
+- **Optional Windows Voice Typing (`Win + H` in TextoDocx and Local 1040 Guide):** Clicking **Dictate** (in TextoDocx or the microphone button in Local 1040 Guide) invokes the native Windows OS Voice Typing feature (`Win + H`). Personal 1040 itself never transmits audio; if you have enabled Microsoft's "Online speech recognition" in Windows Settings, speech processing is controlled by Windows outside Personal 1040's offline boundary and is governed by Microsoft's Windows privacy settings. Do not dictate SSNs or bank numbers.
 
 ### 5. Children's Privacy & Dependents
 Personal 1040 is intended for adults preparing U.S. federal tax drafts. Although a taxpayer may enter dependent information (including minor children's names, dates of birth, and SSNs) strictly for local Form 1040 calculation and PDF generation, that data never leaves your computer.
@@ -62,7 +62,7 @@ La Guía Local 1040 integrada opera 100 % sin conexión mediante un motor local 
 
 ### 4. Enlaces Externos Iniciados por el Usuario y Funciones de Windows
 - **Enlaces Externos:** Los botones hacia páginas oficiales del IRS (`https://www.irs.gov/...`) o actualizaciones de Microsoft Store (`https://apps.microsoft.com/...`) se abren en tu navegador predeterminado **únicamente cuando haces clic en ellos** y se rigen por las políticas de privacidad de dichos sitios.
-- **Dictado por Voz de Windows opcional (`Win + H` en TextoDocx):** El botón **Dictar** invoca el dictado nativo del sistema operativo Windows (`Win + H`). Personal 1040 nunca transmite audio; si activaste "Reconocimiento de voz en línea" en Configuración de Windows, el procesamiento de voz se rige por las políticas de privacidad de Windows/Microsoft. Evita dictar SSN o números bancarios.
+- **Dictado por Voz de Windows opcional (`Win + H` en TextoDocx y Guía Local 1040):** El botón **Dictar** (en TextoDocx o el botón de micrófono en la Guía Local 1040) invoca el dictado nativo del sistema operativo Windows (`Win + H`). Personal 1040 nunca transmite audio; si activaste "Reconocimiento de voz en línea" en Configuración de Windows, el procesamiento de voz escapa al control offline de Personal 1040 y se rige por las políticas de privacidad de Windows/Microsoft. Evita dictar SSN o números bancarios.
 
 ### 5. Privacidad de Menores y Dependientes
 Personal 1040 está diseñada para personas adultas que preparan borradores federales de EE. UU. Aunque el contribuyente puede ingresar datos de dependientes (incluidos menores) únicamente para calcular el Form 1040 local, esos datos nunca salen de tu computadora.
